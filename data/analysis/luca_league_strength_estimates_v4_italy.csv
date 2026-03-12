@@ -1,0 +1,12 @@
+league,estimated_strength_v4,goals_component,assists_component,sample_size,evidence_flag
+2_Bundesliga,-0.9772,-1.3006,-0.6538,211,weak
+Bundesliga,0.1663,-0.0108,0.3434,298,moderate
+Championship,-0.1425,-0.2016,-0.0834,355,moderate
+LaLiga,0.4583,0.3542,0.5623,709,strong
+Ligue 1,-0.2502,0.4029,-0.9034,27,weak
+Ligue 2,0.0013,0.6065,-0.6038,7,weak
+Premier League,1.0000,1.0000,1.0000,474,strong
+Primeira Liga,-0.5362,-0.8022,-0.2703,130,weak
+Segunda,-0.1422,-0.3061,0.0216,637,strong
+Serie A,0.4740,0.4306,0.5174,387,strong
+Serie B,-0.0514,-0.1729,0.0700,231,moderate
